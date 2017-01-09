@@ -23,3 +23,27 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
 
 `git checkout -b retrofit`
+
+1. Adicionar as dependências do Retrofit no arquivo build.gradle (app-level):
+
+    ```
+    compile 'com.squareup.retrofit2:retrofit:2.1.0'
+    compile 'com.squareup.retrofit2:converter-gson:2.1.0'
+    ```
+2. Adicionar a permissão de acesso a Internet no AndroidManifest.xml:
+
+    ```
+    <uses-permission android:name="android.permission.INTERNET" />
+    ```
+3. A partir da [GitHub Status API](https://status.github.com/api), criar a entidade `Status.java` considerando o endpoint `GET /api/last-message.json`;
+4. O Retrofit interpreta sua API HTTP como uma interface Java. Portanto, configure o endpoint em questão da seguinte maneira:
+
+    ```
+    public interface GitHubStatusRepository {
+
+        String BASE_URL = "https://status.github.com/api/";
+
+        @GET("last-message.json")
+        Call<Status> lastMessage();
+    }
+    ```
