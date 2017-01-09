@@ -9,7 +9,7 @@ As requisições e suas respectivas respostas seguem os padrões definidos na [R
 Exemplo de requisição:
 
 **Request**
-```
+```http
 POST http://www.minhaapi.com.br/v1/cliente HTTP/1.1
 Accept: application/json; charset=utf-8
 Accept-Language: pt
@@ -20,7 +20,7 @@ Content-Length: 39
 ```
 
 **Response**
-```
+```http
 Content-Type: application/json; charset=utf-8
 Date: Mon, 09 Jan 2017 11:33:00 GMT
 Content-Length: 44
