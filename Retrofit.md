@@ -39,11 +39,21 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
 4. O Retrofit interpreta sua API HTTP como uma interface Java. Portanto, configure o endpoint em questão da seguinte maneira:
 
     ```
-    public interface GitHubStatusRepository {
+    public interface GitHubStatusApi {
 
         String BASE_URL = "https://status.github.com/api/";
 
         @GET("last-message.json")
         Call<Status> lastMessage();
     }
+    ```
+5. Constrir um objeto do tipo Retrofit usando seu respectivo Builder. Além disso, criar a implementação a partir da interface previamente definida:
+
+    ```
+    final Retrofit retrofit = new Retrofit.Builder()
+        .addConverterFactory(GsonConverterFactory.create())
+        .baseUrl(GitHubStatusRepository.BASE_URL)
+        .build();
+
+    GitHubStatusApi gitHubStatusApiImpl = retrofit.create(GitHubStatusApi.class);
     ```
