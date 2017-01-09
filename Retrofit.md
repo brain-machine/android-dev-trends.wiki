@@ -2,7 +2,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 
 1. Criar um novo projeto no Android Studio (versão de referência 2.2.3);
 2. Entender a estrutura inicial criada pelo IDE;
-3. Configurar o usuário global do Git: `$ git config --global user.name "Venilton FalvoJr"`
+3. Configurar o usuário global do Git: `$ git config --global user.name "Venilton"`
 4. Configurar o email global do Git: `$ git config --global user.email falvojr@gmail.com`
 5. Versionar o projeto no GitHub:
     5. Criar a chave SSH (Settings -> SSH and GPG keys);
