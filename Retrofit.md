@@ -1,0 +1,1 @@
+Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) foi explorada no consumo das seguintes API's: [GitHub](https://developer.github.com/v3) e [GitHub Status](https://status.github.com/api).
