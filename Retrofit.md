@@ -7,8 +7,8 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
     3. Configurar o email global: `$ git config --global user.email falvojr@gmail.com`
     3. Criar a chave SSH (Settings -> SSH and GPG keys);
     3. Criar um novo repositório e seguir as instruções de inicialização via SSH;
-    3. Substituir seu .gitignore por um gerado via [gitignore.io](www.gitignore.io);
     3. Inicializar o git na raiz do projeto: `git init`
+    3. Substituir seu .gitignore por um gerado via [gitignore.io](www.gitignore.io);
     3. Adicionar todos os arquivos ao índice do Git: `git add -A`
     3. Comitar suas alterações: `git commit -m "Seu comentário"`
     3. Associar o repositório ao seu diretório: `git remote add origin git@github.com:user/repo.git`
