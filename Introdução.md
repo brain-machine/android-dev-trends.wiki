@@ -1,6 +1,6 @@
 Tendo em vista a complexidade da ementa proposta, essa aula foi planejada para que os conceitos fundamentais fossem relembrados. Dentre os quais, destacam-se: o protocolo HTTP e o estilo arquitetural REST.
 
-#### Http
+## Http
 
 O protocolo HTTP (Hypertext Transfer Protocol) é um protocolo de comunicação entre cliente e servidor. Basicamente ele funciona através de Requisições (Request) por parte dos clientes e Respostas (Response) pelo servidor.
 
@@ -30,7 +30,7 @@ Content-Length: 44
 
 Especificando um pouco mais as requisições são compostas de:
 
-##### Request Line
+### Request Line
 
 A linha inicial é composta de três partes, separadas por espaço, que especificam o método a ser executado, a identificação do recurso (URI) e a versão do protocolo utilizada.
 
