@@ -10,7 +10,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 6. Versionar o projeto no GitHub:
     6. Criar a chave SSH (Settings -> SSH and GPG keys);
     6. Criar um novo repositório e seguir as instruções via SSH (no diretório do projeto):
-    ```bash
+    ```shell
     git init
     git add -A
     git commit -m "Commit inicial"
@@ -22,7 +22,9 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 
 Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
 
-`git checkout -b retrofit`
+```shell
+git checkout -b retrofit
+```
 
 1. Adicionar as dependências do Retrofit no arquivo build.gradle (app-level):
 
