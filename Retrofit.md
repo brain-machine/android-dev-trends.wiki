@@ -47,7 +47,7 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
         Call<Status> lastMessage();
     }
     ```
-5. Constrir um objeto do tipo Retrofit usando seu respectivo Builder. Além disso, criar a implementação a partir da interface previamente definida:
+5. Construir um objeto do tipo Retrofit usando seu respectivo Builder. Além disso, criar a implementação a partir da interface previamente definida:
 
     ```
     final Retrofit retrofit = new Retrofit.Builder()
@@ -55,5 +55,27 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
         .baseUrl(GitHubStatusRepository.BASE_URL)
         .build();
 
-    GitHubStatusApi ghStatusApiImpl = retrofit.create(GitHubStatusApi.class);
+    GitHubStatusApi statusApiImpl = retrofit.create(GitHubStatusApi.class);
+    ```
+
+6. Agora é possível realizar chamadas síncronas ou assíncronas aos métodos/endpoints definidos pela interface:
+
+    ```
+    Call<Status> call = statusApiImpl.lastMessage();
+
+    // Sync call syntax
+    Status status = call.execute().body();
+    
+    // Async call syntax
+    call.enqueue(new Callback<Status>() {
+        @Override
+        public void onResponse(Call<Status> call, Response<Status> response) {
+            // handle success HTTP request
+        }
+
+        @Override
+        public void onFailure(Call<Status> call, Throwable t) {
+            // handle failure HTTP request
+        }
+    });
     ```
