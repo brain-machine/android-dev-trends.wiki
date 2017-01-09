@@ -55,5 +55,5 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
         .baseUrl(GitHubStatusRepository.BASE_URL)
         .build();
 
-    GitHubStatusApi gitHubStatusApiImpl = retrofit.create(GitHubStatusApi.class);
+    GitHubStatusApi ghStatusApiImpl = retrofit.create(GitHubStatusApi.class);
     ```
