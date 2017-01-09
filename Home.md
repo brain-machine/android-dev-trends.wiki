@@ -1,6 +1,4 @@
-Bem vindo a wiki do treinamento Tendências do Desenvolvimento Android!
-
-Nessa página cada tópico pode ser expandido, apresentando maiores detalhes sobre o desenvolvimento do tema:
+Bem vindo a wiki do treinamento Tendências do Desenvolvimento Android! Nessa página cada tópico pode ser expandido, apresentando maiores detalhes sobre o desenvolvimento do tema:
 
 1. Introdução
 1. Retrofit
