@@ -81,3 +81,53 @@ O método GET, como o próprio nome diz, tem por objetivo a obtenção de um det
 O método GET é considerado um método "seguro", pois semanticamente esta operação serve apenas para consultas, ou seja, o recurso consultado não sofre alteração. Dado a esta característica o método GET não permite o envio de um body na requisição, pois nenhum dado será inserido ou alterado.
 
 Sempre que entramos em um website pelo nosso navegador o mesmo efetua operações de GET para a obtenção do HTML, CSS etc a serem exibidos.
+
+#### HEAD
+
+O método HEAD é uma variação do método GET onde o body da resposta não é retornada, ou seja, serve para a verificação dos cabeçalhos e do status code retornado pelo servidor. Pode ser utilizado para a validação de um determinado recurso, por exemplo, se um determinado cliente existe.
+
+#### POST
+
+O método POST serve para o processamento de uma determinada ação, bem como, a inclusão de novos registros.
+
+Por exemplo, se efetuarmos um POST sobre a URI http://www.minhaapi.com.br/v1/cliente espera-se que um novo cliente será "inserido" na base de dados.
+
+Este método é considerado "Inseguro" uma vez que o mesmo cria ou computa ações sobre recursos do servidor.
+
+#### PUT
+
+O método PUT tem por objetivo alterar um determinado recurso do servidor. Por exemplo, ao efetuarmos um PUT sobre a URI http://www.minhaapi.com.br/v1/cliente/10 espera-se que o cliente de ID 10 (especificado na URL) será alterado mediante as informações passadas no body.
+
+#### DELETE
+
+O método DELETE tem por objetivo excluir um determinado recurso do servidor. Por exemplo, ao efetuarmos um DELETE sobre a URI http://www.minhaapi.com.br/v1/cliente/10 espera-se que o cliente cujo ID 10 (especificado na URL) será excluído.
+
+### Envio de parâmetros e informações
+
+Existem diversas formas de enviarmos parâmetros e informações para o servidor. Abaixo entenderemos cada uma delas e sua utilização adequada.
+
+#### URI
+
+Podemos enviar parâmetros para o servidor na composição das URIs.
+
+Por exemplo, identificar de um determinado recurso: http://www.minhaapi.com.br/v1/cliente/10.
+
+#### Query String
+
+Ao compormos nossa URL podemos passar parâmetros através de uma Query String. Por exemplo, podemos solicitar através de um GET todos os clientes cujo nome é "Renan" e idade de "25" anos: http://www.minhaapi.com.br/v1/clientes?nome=Renan&idade=25.
+
+Reparem que a query começa a partir do "?" e que os parâmetros são especificados através de chave valor e separados por "&".
+
+Obs: O conceito fundamental em utilizar a URI e URL para passarmos parâmetros é a ideia de que, ao copiarmos a URL em outro navegador, ou enviarmos para um amigo, o mesmo recurso será recuperado.
+
+#### Header
+
+A ideia de se utilizar o header para passagem de parâmetros, é a de enviar metadados sobre a nossa requisição, bem como informações únicas como tokens de autenticação.
+
+Por exemplo, enviar o tipo de dado que aceito como resposta.
+
+#### Body
+
+Em alguns métodos o body não está disponível, entretanto o objetivo dele é enviar os dados a serem computados durante a requisição.
+
+Por exemplo, ao realizarmos um PUT na URI "http://www.minhaapi.com.br/v1/cliente/10" o body deve conter as informações a serem alteradas no recurso.
