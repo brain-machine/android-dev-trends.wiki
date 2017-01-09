@@ -8,7 +8,7 @@ As requisições e suas respectivas respostas seguem os padrões definidos na [R
 
 Exemplo de requisição:
 
-**Request**
+Request
 ```http
 POST http://www.minhaapi.com.br/v1/cliente HTTP/1.1
 Accept: application/json; charset=utf-8
@@ -19,8 +19,9 @@ Content-Length: 39
 { "nome" : "Renan Johannsen de Paula" }
 ```
 
-**Response**
+Response
 ```http
+status: 200
 Content-Type: application/json; charset=utf-8
 Date: Mon, 09 Jan 2017 11:33:00 GMT
 Content-Length: 44
@@ -57,15 +58,7 @@ O header basicamente detalha os metadados da requisição.
 
 Alguns métodos do protocolo HTTP permitem o envio de dados para o servidor através do body da requisição.
 
-É obrigatório a inserção de uma linha em branco entre o header e o body.
-
 Exemplo:
 ```http
-POST http://www.minhaapi.com.br/v1/cliente HTTP/1.1
-Accept: application/json; charset=utf-8
-Accept-Language: pt
-Content-Type: application/json; charset=utf-8
-Content-Length: 39
-
 { "nome" : "Renan Johannsen de Paula" }
 ```
