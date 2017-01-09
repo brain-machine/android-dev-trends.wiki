@@ -1,5 +1,7 @@
 Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será aplicada no consumo das seguintes API's: [GitHub](https://developer.github.com/v3) e [GitHub Status](https://status.github.com/api). Para isso, as seguintes atividades serão desenvolvidas:
 
+#### Novo Projeto
+
 1. Criar um novo projeto no Android Studio (versão de referência 2.2.3);
 2. Entender a estrutura inicial criada pelo IDE;
 3. Configurar o usuário global do Git: `$ git config --global user.name "Venilton"`
