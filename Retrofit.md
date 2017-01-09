@@ -6,15 +6,17 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 2. Entender a estrutura inicial criada pelo IDE;
 3. Configurar o usuário global do Git: `git config --global user.name "Venilton"`
 4. Configurar o email global do Git: `git config --global user.email falvojr@gmail.com`
-5. Versionar o projeto no GitHub:
-    5. Criar a chave SSH (Settings -> SSH and GPG keys);
-    5. Criar um novo repositório e seguir as instruções via SSH (no diretório do projeto):
-    5. Substituir seu .gitignore por um gerado via [gitignore.io](www.gitignore.io) (opcional);
-    5. `git init`
-    5. `git add -A`
-    5. `git commit -m "Seu comentário"`
-    5. `git remote add origin git@github.com:user/repo.git`
-    5. `git push -u origin master`
+5. Substituir seu .gitignore por um gerado via [gitignore.io](www.gitignore.io) (opcional);
+6. Versionar o projeto no GitHub:
+    6. Criar a chave SSH (Settings -> SSH and GPG keys);
+    6. Criar um novo repositório e seguir as instruções via SSH (no diretório do projeto):
+    ```
+    git init
+    git add -A
+    git commit -m "Commit inicial"
+    git remote add origin git@github.com:falvojr/android-dev-trends.git
+    git push -u origin master
+    ```
 
 #### Configurando o Retrofit
 
