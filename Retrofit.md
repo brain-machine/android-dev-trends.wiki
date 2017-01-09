@@ -11,5 +11,5 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
     3. Substituir seu .gitignore por um gerado via [gitignore.io](www.gitignore.io);
     3. Adicionar todos os arquivos ao índice do Git: `git add -A`
     3. Comitar suas alterações: `git commit -m "Seu comentário"`
-    3. Associar o repositório ao seu diretório: `git remote add origin git@github.com:user/repo.git`
+    3. Associar o repositório remoto ao seu diretório local: `git remote add origin git@github.com:user/repo.git`
     3. Atualizar o repositório remoto: `git push -u origin master`
