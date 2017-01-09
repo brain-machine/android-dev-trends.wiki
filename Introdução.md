@@ -141,3 +141,48 @@ A status line é composta pela versão do protocolo HTTP, um código de status (
 O Status-Code indica qual o resultado obtido após a computação da requisição. Os status são divididos em famílias e cada família possui uma semântica própria.
 
 Dentre as famílias estão:
+
+| Família | Resultado |
+| ---------- | ------------- |
+| 1xx | Informativo |
+| 2xx | Sucesso |
+| 3xx | Redirecionamento |
+| 4xx | Erro de cliente |
+| 5xx | Outros erros |
+
+Exemplos:
+- Se uma requisição retornar **200** como status code significa que tudo foi computado devidamente.
+- Se uma requisição retornar **404** quer dizer que o recurso especificado pelo cliente não foi encontrado.
+- Se uma requisição retornar **500** quer dizer que um erro inesperado aconteceu no servidor.
+
+## REST
+
+O REST (Transferência de Estado Representacional) é um conjunto de princípios arquiteturais incorporados ao HTTP.
+
+APIS REST basicamente exploram a semântica e as funcionalidades do protocolo para expor uma interface padronizada e uniforme. 
+
+Parece meio óbvio fazer uso das funcionalidades do protocolo e seguir as sua especificação, entretanto há uma grande parcela de desenvolvedores que não conhecem bem o suficiente o protocolo e acabam utilizando o mesmo de forma inadequada.
+
+Exemplos clássicos do mau uso do protocolo:
+- Métodos get que alteram o estado do servidor;
+- Despadronização do aceso aos recursos;
+- Utilização do POST para a execução de todos os tipos de operações;
+- Utilização incorreta dos códigos de status;
+
+Para nos auxiliar na criação de aplicações semânticas e padronizadas devemos nos espelhar nos princípios trazidos pelo REST que estão listados abaixo.
+
+#### Princípios
+
+- Manter a comunicação cliente-servidor livre de estado, ou seja, as requisições HTTP devem conter todos os insumos necessários para o processamento da mesma. Em outras palavras evite ao máximo a utilização de sessão.
+- Utilização adequada dos métodos suportados pelo protocolo HTTP. Exemplo: dado um determinado recurso, como **http://www.minhaapi.com.br/v1/cliente/** implicitamente sabemos que se fizermos um post sobre ele, estaríamos realizando a inserção de um novo cliente passado no body; Se executarmos um GET em **http://www.minhaapi.com.br/v1/cliente/10** o resultado esperado é a obtenção do cliente cujo id é 10 e assim por diante.
+- Padronização da identificação dos recursos, como **"/cliente"**, **"/usuário"** etc.
+- Utilização de hipermídia para interligar as operações. Exemplo, ao inserirmos um cliente, retornar no corpo da mensagem um link para a consulta do cliente inserido, como por exemplo **http://www.minhaapi.com.br/v1/cliente/11** onde o id 11 foi gerado pela inserção do recurso.
+
+## Conclusão
+
+Existem diversas características sobre o protocolo HTTP e sobre o REST propriamente dito que não foram abordados neste artigo, entretanto com os conceitos abordados não temos mais desculpas para negligenciarmos nossas aplicações.
+
+A seguir encontra-se uma lista de materiais relacionados e indicados para o estudo:
+
+- [Especificação HTTP - RFC2616](https://tools.ietf.org/html/rfc2616);
+- [Como eu expliquei REST para a minha mulher](https://distopico.wordpress.com/traducao-de-how-i-explained-rest-to-my-wife/);
