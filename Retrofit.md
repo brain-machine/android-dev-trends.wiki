@@ -15,3 +15,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
     5. Comitar suas alterações: `git commit -m "Seu comentário"`
     5. Associar o repositório remoto ao seu diretório local: `git remote add origin git@github.com:user/repo.git`
     5. Atualizar o repositório remoto: `git push -u origin master`
+
+#### Configurando o Retrofit
+
+Antes de configurar o Retrofit, iremos criar uma nova branch (`git checkout -b retrofit`), responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
