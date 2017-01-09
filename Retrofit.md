@@ -18,4 +18,6 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 
 #### Configurando o Retrofit
 
-Antes de configurar o Retrofit, iremos criar uma nova branch (`git checkout -b retrofit`), responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
+Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
+
+`git checkout -b retrofit`
