@@ -21,7 +21,7 @@ Content-Length: 39
 
 Response
 ```http
-status: 200
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 Date: Mon, 09 Jan 2017 11:33:00 GMT
 Content-Length: 44
@@ -131,3 +131,13 @@ Por exemplo, enviar o tipo de dado que aceito como resposta.
 Em alguns métodos o body não está disponível, entretanto o objetivo dele é enviar os dados a serem computados durante a requisição.
 
 Por exemplo, ao realizarmos um PUT na URI "http://www.minhaapi.com.br/v1/cliente/10" o body deve conter as informações a serem alteradas no recurso.
+
+### Response
+
+Para cada requisição há uma resposta por parte do host (servidor). As respostas são parecidas com as requisições e possuem uma linha inicial (status-line), cabeçalho (response header) e um possível body.
+
+A status line é composta pela versão do protocolo HTTP, um código de status (status-code) da resposta, e uma descrição do código do status (reason-phrase).
+
+O Status-Code indica qual o resultado obtido após a computação da requisição. Os status são divididos em famílias e cada família possui uma semântica própria.
+
+Dentre as famílias estão:
