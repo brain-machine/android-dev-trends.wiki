@@ -27,3 +27,11 @@ Content-Length: 44
 
 { "message" : "Sucesso em primeiro lugar!" }
 ```
+
+Especificando um pouco mais as requisições são compostas de:
+
+##### Request Line
+
+A linha inicial é composta de três partes, separadas por espaço, que especificam o método a ser executado, a identificação do recurso (URI) e a versão do protocolo utilizada.
+
+Basicamente o método detalha o processamento que será efetuado sobre um determinado recurso, a URI identifica o recurso alvo deste processamento e a versão do protocolo especifica a forma de computação da requisição.
