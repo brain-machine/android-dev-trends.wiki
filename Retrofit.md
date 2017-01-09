@@ -10,7 +10,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 6. Versionar o projeto no GitHub:
     6. Criar a chave SSH (Settings -> SSH and GPG keys);
     6. Criar um novo repositório e seguir as instruções via SSH (no diretório do projeto):
-    ```git
+    ```bash
     git init
     git add -A
     git commit -m "Commit inicial"
