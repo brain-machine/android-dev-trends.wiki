@@ -1,4 +1,4 @@
-Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será aplicada no consumo das seguintes API's: [GitHub](https://developer.github.com/v3) e [GitHub Status](https://status.github.com/api). Para isso, as seguintes atividades serão desenvolvidas:
+Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será aplicada no consumo das seguintes API's: [GitHub Status](https://status.github.com/api) e [GitHub](https://developer.github.com/v3). Para isso, as seguintes atividades serão desenvolvidas:
 
 #### Novo Projeto
 
