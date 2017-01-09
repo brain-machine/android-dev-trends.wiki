@@ -10,7 +10,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
 6. Versionar o projeto no GitHub:
     6. Criar a chave SSH (Settings -> SSH and GPG keys);
     6. Criar um novo repositório e seguir as instruções via SSH (no diretório do projeto):
-    ```
+    ```git
     git init
     git add -A
     git commit -m "Commit inicial"
@@ -26,19 +26,19 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
 
 1. Adicionar as dependências do Retrofit no arquivo build.gradle (app-level):
 
-    ```
+    ```gradle
     compile 'com.squareup.retrofit2:retrofit:2.1.0'
     compile 'com.squareup.retrofit2:converter-gson:2.1.0'
     ```
 2. Adicionar a permissão de acesso a Internet no AndroidManifest.xml:
 
-    ```
+    ```xml
     <uses-permission android:name="android.permission.INTERNET" />
     ```
 3. A partir da [GitHub Status API](https://status.github.com/api), criar a entidade `Status.java` considerando o endpoint `GET /api/last-message.json`;
 4. O Retrofit interpreta sua API HTTP como uma interface Java. Portanto, configure o endpoint em questão da seguinte maneira:
 
-    ```
+    ```java
     public interface GitHubStatusApi {
 
         String BASE_URL = "https://status.github.com/api/";
@@ -49,7 +49,7 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
     ```
 5. Construir um objeto do tipo Retrofit usando seu respectivo Builder. Além disso, criar a implementação a partir da interface previamente definida:
 
-    ```
+    ```java
     final Retrofit retrofit = new Retrofit.Builder()
         .addConverterFactory(GsonConverterFactory.create())
         .baseUrl(GitHubStatusRepository.BASE_URL)
@@ -60,7 +60,7 @@ Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por t
 
 6. Agora é possível realizar chamadas síncronas ou assíncronas aos métodos/endpoints definidos pela interface:
 
-    ```
+    ```java
     Call<Status> call = statusApiImpl.lastMessage();
 
     // Sync call syntax
