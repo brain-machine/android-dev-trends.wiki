@@ -98,3 +98,35 @@
       getIntent().setData(null);
     }
   }
+  ```
+9. A partir da [GitHub OAuth API](https://developer.github.com/v3/oauth/), criar a entidade AccessToken.java  considerando o endpoint [`POST /access_token`](https://developer.github.com/v3/oauth/#2-github-redirects-back-to-your-site):
+
+  ```java
+  public class AccessToken {
+    public String access_token;
+    public String token_type;
+
+    public String getAuthCredential() {
+    // OAuth requires uppercase Authorization HTTP header value for token type
+    if (!Character.isUpperCase(token_type.charAt(0))) {
+      final String firstChar = Character.toString(token_type.charAt(0)).toUpperCase();
+      token_type = firstChar + token_type.substring(1);
+    }
+    return token_type + " " + access_token;
+    }
+  }
+  ```
+
+10. Adicionar o endpoint responsável por recuperar o token de acesso em sua interface:
+
+  ```java
+  @Headers({"Accept: application/json"})
+  @FormUrlEncoded
+  @POST("access_token")
+  Call<AccessToken> accessToken(
+    @Field("client_id") String clientId,
+    @Field("client_secret") String clientSecret,
+    @Field("code") String code);
+  ```
+
+11. Realizar o tratamento dos erros pensando em estrutura de callback do Retrofit.
