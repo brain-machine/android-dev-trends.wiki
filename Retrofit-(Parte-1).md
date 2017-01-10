@@ -84,7 +84,7 @@ git checkout -b retrofit
 7. Utilizar o objeto do tipo Response para para verificar o sucesso da chamada e refinar seu tratamento de erros;
 8. Como atividade final, adicione em sua interface visual um ImageView e um TextView. Esses componentes devem representar através de diferentes cores o Status da API: `good` (verde), `minor` (laranja, uma delícia de cor) e `major` (vermelho).
 
-##### Referências
+#### Links Úteis
 
 1. [Retrofit (GitHub)](https://github.com/square/retrofit)
 2. [Android Dashboard](https://developer.android.com/about/dashboards/index.html?hl=en-US)
