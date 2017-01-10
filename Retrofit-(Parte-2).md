@@ -107,12 +107,12 @@
     public String token_type;
 
     public String getAuthCredential() {
-    // OAuth requires uppercase Authorization HTTP header value for token type
-    if (!Character.isUpperCase(token_type.charAt(0))) {
-      final String firstChar = Character.toString(token_type.charAt(0)).toUpperCase();
-      token_type = firstChar + token_type.substring(1);
-    }
-    return token_type + " " + access_token;
+        final char firstChar = token_type.charAt(0);
+        if (!Character.isUpperCase(firstChar)) {
+            final String first = Character.toString(firstChar).toUpperCase();
+            token_type = first + token_type.substring(1);
+        }
+        return token_type + " " + access_token;
     }
   }
   ```
