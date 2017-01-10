@@ -33,7 +33,7 @@
   8. O hash _**Base64**_ deve ser gerado a partir da string "**_username_**:**_password_**", onde _username_ e _password_ representam o usuário e senha digitados. Com isso sua credencial ficará parecida com isso: `Basic aHR0cHdhdGNoOmY=`;
   8. Para adicionar o _Header_ de autorização em seu endpoint, basta adicionar um parâmetro do tipo String (que representará sua credencial) e anotá-lo com `@Header("Authorization")`. Outra alternativa interessante é utilizar um `Interceptor`, como [neste artigo](https://futurestud.io/tutorials/android-basic-authentication-with-retrofit);
   8. Finalmente, para gerar sua credencial _Basic Authetication_ use o método útil `Credentials.basic(username, password)`.
-9. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit.
+9. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial utilizada através de [SharedPreferences](https://developer.android.com/training/basics/data-storage/shared-preferences.html).
 
 #### OAuth
 
@@ -128,5 +128,4 @@
     @Field("client_secret") String clientSecret,
     @Field("code") String code);
   ```
-
-11. Realizar o tratamento dos erros pensando em estrutura de callback do Retrofit.
+11. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial obtida pelo objeto AccessToken reaproveitando a SharedPreference utilizada anteriormente. Isso garantirá que nossa aplicação funcionará da mesma forma, independentemente da estratégia de autenticação, pois o header `Authorization` enviará `Basic HASH_BASE64` ou `Bearer TOKEN_OAUTH`.
