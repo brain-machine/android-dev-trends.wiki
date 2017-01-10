@@ -86,6 +86,6 @@ git checkout -b retrofit
 
 #### Links Úteis
 
-1. [Retrofit (GitHub)](https://github.com/square/retrofit)
+1. [Retrofit](https://square.github.io/retrofit)
 2. [Android Dashboard](https://developer.android.com/about/dashboards/index.html?hl=en-US)
 3. [Add Multi-Density Vector Graphics](https://developer.android.com/studio/write/vector-asset-studio.html)
