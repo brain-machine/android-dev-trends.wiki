@@ -62,18 +62,41 @@
   <action android:name="android.intent.action.VIEW" />
   <category android:name="android.intent.category.DEFAULT" />
   <category android:name="android.intent.category.BROWSABLE" />
-  <data android:host="@string/oauth_host" 
-      android:scheme="@string/oauth_schema" />
+  <data android:host="@string/oauth_host" android:scheme="@string/oauth_schema" />
   ```
 7. No evento de click do seu novo botão, adicione o seguinte código:
 
   ```java
   final String baseUrl = GitHubOAuthApi.BASE_URL + "authorize";
   final String clientId = getString(R.string.oauth_client_id);
-  final String redirectUri = getString(R.string.oauth_schema) + "://" 
-        + getString(R.string.oauth_host);
+  final String redirectUri = this.getOAuthRedirectUri();
   final Uri uri = Uri.parse(baseUrl + "?client_id=" + clientId 
         + "&redirect_uri=" + redirectUri)
   Intent intent = new Intent(Intent.ACTION_VIEW, uri);
   startActivity(intent);
   ```
+
+ ```java
+  private String getOAuthRedirectUri() {
+    return getString(R.string.oauth_schema) + "://" + getString(R.string.oauth_host);
+  }
+  ```
+8. Adicionar a chamada ao seguinte código no método onResume de sua activity:
+
+  ```java
+  private void processOAuthRedirectUri() {
+      // Os intent-filter's definidos permitem a interceptação na volta do ACTION_VIEW
+      final Uri uri = getIntent().getData();
+      if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) {
+            String code = uri.getQueryParameter("code");
+            if (code != null) {
+                final String clientId = getString(R.string.oauth_client_id);
+                final String clientSecret = getString(R.string.oauth_client_secret);
+                //TODO Pegar o access token
+            } else if (uri.getQueryParameter("error") != null) {
+                //TODO Tratar erro
+            }
+            // Limpar os dados para evitar chamadas multiplas
+            getIntent().setData(null);
+        }
+    }
