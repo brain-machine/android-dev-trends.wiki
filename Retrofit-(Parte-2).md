@@ -87,7 +87,7 @@
   private void processOAuthRedirectUri() {
     // Os intent-filter's permitem a interação com o ACTION_VIEW
     final Uri uri = getIntent().getData();
-    if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) 
+    if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) {
       String code = uri.getQueryParameter("code");
       if (code != null) {
         //TODO Pegar o access token (Client ID, Client Secret e Code)
