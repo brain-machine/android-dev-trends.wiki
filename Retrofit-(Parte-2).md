@@ -55,7 +55,7 @@
     String BASE_URL = "https://github.com/login/oauth/";
   }
   ```
-6. Para que seu App tenha a capacidade de interceptar seua "Authorization callback URL", adicione os seguintes elementos na tag _intent-filter_ de sua activity no AndroidManifest.xml:
+6. Para que seu App tenha a capacidade de interceptar a URL de callback cadastrada, adicione os seguintes elementos na tag _intent-filter_ de sua activity no AndroidManifest.xml:
 
   ```xml
   <!-- OAuth Intent Filters -->
@@ -81,7 +81,7 @@
     return getString(R.string.oauth_schema) + "://" + getString(R.string.oauth_host);
   }
   ```
-8. Adicionar a chamada ao seguinte código no método onResume de sua activity:
+8. Adicionar a chamada ao seguinte código no método onResume de sua activity. Ele será chamado no momento em que o browser redirecionar para a URL de callback:
 
   ```java
   private void processOAuthRedirectUri() {
@@ -94,7 +94,7 @@
       } else if (uri.getQueryParameter("error") != null) {
         //TODO Tratar erro
       }
-      // Limpar os dados para evitar chamadas multiplas
+      // Limpar os dados para evitar chamadas múltiplas
       getIntent().setData(null);
     }
   }
