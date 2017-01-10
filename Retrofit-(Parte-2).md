@@ -85,7 +85,7 @@
 
   ```java
   private void processOAuthRedirectUri() {
-    // Os intent-filter's definidos permitem a interceptação na volta do ACTION_VIEW
+    // Os intent-filter's permitem a interação com o ACTION_VIEW
     final Uri uri = getIntent().getData();
     if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) 
       String code = uri.getQueryParameter("code");
