@@ -128,4 +128,4 @@
     @Field("client_secret") String clientSecret,
     @Field("code") String code);
   ```
-11. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial obtida pelo objeto AccessToken reaproveitando a SharedPreference utilizada anteriormente. Isso garantirá que nossa aplicação funcionará da mesma forma, independentemente da estratégia de autenticação, pois o header `Authorization` enviará `Basic HASH_BASE64` ou `Bearer TOKEN_OAUTH`.
+11. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial obtida pelo objeto AccessToken reaproveitando a SharedPreference utilizada anteriormente. Isso garantirá que nossa aplicação se autorize independentemente da estratégia de autenticação, pois o _Header_ `Authorization` enviará a credencial de acordo com a SharedPreference armazenada: `Basic HASH_BASE64` ou `Bearer TOKEN_OAUTH`.
