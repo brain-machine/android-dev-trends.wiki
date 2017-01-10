@@ -62,7 +62,8 @@
   <action android:name="android.intent.action.VIEW" />
   <category android:name="android.intent.category.DEFAULT" />
   <category android:name="android.intent.category.BROWSABLE" />
-  <data android:host="@string/oauth_host" android:scheme="@string/oauth_schema" />
+  <data android:host="@string/oauth_host" 
+      android:scheme="@string/oauth_schema" />
   ```
 7. No evento de click do seu novo botão, adicione o seguinte código:
 
