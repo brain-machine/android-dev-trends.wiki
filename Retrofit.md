@@ -54,7 +54,7 @@ git checkout -b retrofit
     ```java
     final Retrofit retrofit = new Retrofit.Builder()
         .addConverterFactory(GsonConverterFactory.create())
-        .baseUrl(GitHubStatusRepository.BASE_URL)
+        .baseUrl(GitHubStatusApi.BASE_URL)
         .build();
 
     GitHubStatusApi statusApiImpl = retrofit.create(GitHubStatusApi.class);
