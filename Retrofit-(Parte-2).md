@@ -19,5 +19,8 @@
             android:inputType="textPassword" />
     </android.support.design.widget.TextInputLayout>
     ```
+2. [Hands On] Realizar os _binds_ dos componentes criados em sua respectiva Activity;
+3. [Hands On] Adicionar um _listener_ de click no botão criado;
+4. [Hands On] Validar a obrigatoriedade nos dois campos de texto criados;
 
 #### OAuth
