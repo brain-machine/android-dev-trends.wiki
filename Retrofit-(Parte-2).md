@@ -90,9 +90,7 @@
       if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) {
             String code = uri.getQueryParameter("code");
             if (code != null) {
-                final String clientId = getString(R.string.oauth_client_id);
-                final String clientSecret = getString(R.string.oauth_client_secret);
-                //TODO Pegar o access token
+                //TODO Pegar o access token (Client ID, Client Secret e Code)
             } else if (uri.getQueryParameter("error") != null) {
                 //TODO Tratar erro
             }
