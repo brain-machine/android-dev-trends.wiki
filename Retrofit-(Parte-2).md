@@ -85,16 +85,16 @@
 
   ```java
   private void processOAuthRedirectUri() {
-      // Os intent-filter's definidos permitem a interceptação na volta do ACTION_VIEW
-      final Uri uri = getIntent().getData();
-      if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) {
-            String code = uri.getQueryParameter("code");
-            if (code != null) {
-                //TODO Pegar o access token (Client ID, Client Secret e Code)
-            } else if (uri.getQueryParameter("error") != null) {
-                //TODO Tratar erro
-            }
-            // Limpar os dados para evitar chamadas multiplas
-            getIntent().setData(null);
-        }
+    // Os intent-filter's definidos permitem a interceptação na volta do ACTION_VIEW
+    final Uri uri = getIntent().getData();
+    if (uri != null && uri.toString().startsWith(this.getOAuthRedirectUri())) 
+      String code = uri.getQueryParameter("code");
+      if (code != null) {
+        //TODO Pegar o access token (Client ID, Client Secret e Code)
+      } else if (uri.getQueryParameter("error") != null) {
+        //TODO Tratar erro
+      }
+      // Limpar os dados para evitar chamadas multiplas
+      getIntent().setData(null);
     }
+  }
