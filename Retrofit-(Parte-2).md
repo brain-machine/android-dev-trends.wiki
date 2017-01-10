@@ -23,5 +23,16 @@
 3. [Hands On] Adicionar um _listener_ de click no botão criado;
 4. [Hands On] Validar a obrigatoriedade dos dois campos de texto criados;
 5. [Hands On] Fazer a internacionalização (i18n) das strings para Português do Brasil;
+5. [Hands On] A partir da [GitHub API](https://developer.github.com/v3/), criar a entidade User.java (somente com o atributo login por enquanto) considerando o endpoint [`GET /user`](https://developer.github.com/v3/auth/#basic-authentication);
+6. [Hands On] Criar uma nova interface Java com a `BASE_URL` e endpoint em questão;
+7. [Hands On] Consumir o endpoint `GET /user`, passando o _Header_ de autorização usando _Basic Authetication_:
+
+  ```http
+  Authorization: Basic HASH_BASE64
+  ```
+  7. O hash em Base64 de ser gerado a partir da string "{username}:{password}", onde {username} e {password} representam o usuário e senha digitados. Com isso sua credencial ficará parecida com isso: `Basic aHR0cHdhdGNoOmY=`;
+  7. Para adicionar o _Header_ de autorização em seu endpoint, basta adicionar um parâmetro do tipo String (que representará sua credencial) e anotá-lo com `@Header("Authorization")`. Outra alternativa interessante é utilizar um `Interceptor`, como [neste artigo](https://futurestud.io/tutorials/android-basic-authentication-with-retrofit);
+  7. Finalmente, para gerar sua credencial _Basic Authetication_ use o método útil `Credentials.basic(username, password)`.
+8. Por fim, 
 
 #### OAuth
