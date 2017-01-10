@@ -8,15 +8,15 @@
 
     ```xml
     <android.support.design.widget.TextInputLayout
+        android:id="@+id/tilUsername"
         android:layout_width="match_parent"
+        android:hint="@string/txt_username"
         android:layout_height="wrap_content">
 
-        <EditText
-            android:id="@+id/etPassword"
+        <android.support.design.widget.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="@string/txt_password"
-            android:inputType="textPassword" />
+            android:inputType="text" />
     </android.support.design.widget.TextInputLayout>
     ```
 2. [Hands On] Realizar os _binds_ dos componentes criados em sua respectiva Activity;
