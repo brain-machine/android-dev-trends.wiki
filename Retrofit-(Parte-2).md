@@ -21,6 +21,7 @@
     ```
 2. [Hands On] Realizar os _binds_ dos componentes criados em sua respectiva Activity;
 3. [Hands On] Adicionar um _listener_ de click no botão criado;
-4. [Hands On] Validar a obrigatoriedade nos dois campos de texto criados;
+4. [Hands On] Validar a obrigatoriedade dos dois campos de texto criados;
+5. [Hands On] Fazer a internacionalização (i18n) das strings para Português do Brasil;
 
 #### OAuth
