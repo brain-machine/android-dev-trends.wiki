@@ -82,7 +82,7 @@ git checkout -b retrofit
     });
     ```
 7. Utilizar o objeto do tipo Response para para verificar o sucesso da chamada e refinar seu tratamento de erros;
-8. Como atividade final, adicione em sua interface visual um ImageView e um TextView. Esses componentes devem representar através de diferentes cores o Status da API: `good` (verde), `minor` (laranja, uma delícia de cor) e `major` (vermelho).
+8. Como atividade final, adicione em sua interface visual um ImageView e um TextView. Esses componentes devem representar através de diferentes cores o Status da API: `good` (verde), `minor` (laranja, uma delícia de cor) e `major` (vermelho). Além disso, pense em maneiras de melhorar/refatorar sua implementação.
 
 #### Links Úteis
 
