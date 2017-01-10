@@ -129,3 +129,9 @@
     @Field("code") String code);
   ```
 11. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial obtida pelo objeto AccessToken reaproveitando a SharedPreference utilizada anteriormente. Isso garantirá que nossa aplicação se autorize independentemente da estratégia de autenticação, pois o _Header_ `Authorization` enviará a credencial de acordo com a SharedPreference armazenada: `Basic HASH_BASE64` ou `Bearer TOKEN_OAUTH`.
+
+#### Links Úteis
+
+1. [Basic Athentication](https://futurestud.io/tutorials/android-basic-authentication-with-retrofit)
+1. [Token Authentication](https://futurestud.io/tutorials/retrofit-token-authentication-on-android)
+3. [OAuth](https://futurestud.io/tutorials/oauth-2-on-android-with-retrofit)
