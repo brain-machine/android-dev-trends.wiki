@@ -55,3 +55,13 @@
     String BASE_URL = "https://github.com/login/oauth/";
   }
   ```
+6. No evento de click do seu novo botão, adicione o seguinte código:
+
+  ```java
+  final String baseUrl = GitHubOAuthApi.BASE_URL + "authorize";
+  final String clientId = getString(R.string.oauth_client_id);
+  final String redirectUri = getString(R.string.oauth_schema) + "://" + getString(R.string.oauth_host);
+  final Uri uri = Uri.parse(baseUrl + "?client_id=" + clientId + "&redirect_uri=" + redirectUri)
+  Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+  startActivity(intent);
+  ```
