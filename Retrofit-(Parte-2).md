@@ -36,3 +36,15 @@
 9. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit.
 
 #### OAuth
+
+1. [Hands On] Para a autenticação via OAuth, adicione outro botão em seu layout;
+2. [Hands On] Realizar o _bind_ e adicionar seu respectivo fluxo de click;
+3. Antes de continuar, é necessário [Registrar uma nova Aplicação OAuth em seu GitHub](https://github.com/settings/developers);
+4. O passo anterior deve gerar um Client ID e um Client Secret, os quais iremos registrar em nosso arquivo de strings, além do _host_ e _schema_ de sua "Authorization callback URL":
+
+  ```xml
+  <string name="oauth_client_id">CLIENT_ID</string>
+  <string name="oauth_client_secret">CLIENT_SECRET</string>
+  <string name="oauth_host">brainmachine.io</string>
+  <string name="oauth_schema">http</string>
+  ```
