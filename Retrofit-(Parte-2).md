@@ -55,7 +55,16 @@
     String BASE_URL = "https://github.com/login/oauth/";
   }
   ```
-6. No evento de click do seu novo botão, adicione o seguinte código:
+6. Para que seu App tenha a capacidade de interceptar seua "Authorization callback URL", adicione os seguintes elementos na tag _intent-filter_ de sua activity no AndroidManifest.xml:
+
+  ```xml
+  <!-- OAuth Intent Filters -->
+  <action android:name="android.intent.action.VIEW" />
+  <category android:name="android.intent.category.DEFAULT" />
+  <category android:name="android.intent.category.BROWSABLE" />
+  <data android:host="@string/oauth_host" android:scheme="@string/oauth_schema" />
+  ```
+7. No evento de click do seu novo botão, adicione o seguinte código:
 
   ```java
   final String baseUrl = GitHubOAuthApi.BASE_URL + "authorize";
