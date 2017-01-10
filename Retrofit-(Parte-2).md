@@ -48,3 +48,10 @@
   <string name="oauth_host">brainmachine.io</string>
   <string name="oauth_schema">http</string>
   ```
+5. Nessa estratégia, o processo de autorização terá dois passos, ambos executados em uma nova URL base. Por isso, prepare uma nova interface para a [API OAuth do GitHub](https://developer.github.com/v3/oauth/):
+
+  ```java
+  public interface GitHubOAuthApi {
+    String BASE_URL = "https://github.com/login/oauth/";
+  }
+  ```
