@@ -1,5 +1,11 @@
 ### Configurando o RxJava/RxAndroid
 
+Antes de configurar o RxJava/RxAndroid, iremos criar uma nova branch, responsável por toda a implementação relacionada a esse tópico:
+
+```bash
+git checkout -b rxjava
+```
+
 1. Primeiramente adicione a dependência do RxJava (e seu respectivo adapter para o Retrofit):
   ```gradle
   compile "com.squareup.retrofit2:adapter-rxjava:${retrofitLibVersion}"
