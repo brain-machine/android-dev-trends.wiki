@@ -1,4 +1,4 @@
-#### Basic Authetication
+### Basic Authetication
 
 1. Dando continuidade às atividades desenvolvidas na [Parte 1](https://github.com/brain-machine/android-dev-trends/wiki/Retrofit-(Parte-1)), incluir dois EditText's e um Button ao seu layout. Para que os padrões de visuais sejam seguidos, adicione a dependência da [Design Support Library](https://developer.android.com/topic/libraries/support-library/features.html#design) em seu build.gradle (app-level). Com isso, será possível utilizar o conceito de _Floating Labels_ em seus campos de texto.
 
@@ -35,7 +35,7 @@
   8. Finalmente, para gerar sua credencial _Basic Authetication_ use o método útil `Credentials.basic(username, password)`.
 9. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial utilizada através de [SharedPreferences](https://developer.android.com/training/basics/data-storage/shared-preferences.html).
 
-#### OAuth
+### OAuth
 
 1. [Hands On] Para a autenticação via OAuth, adicione outro botão em seu layout;
 2. [Hands On] Realizar o _bind_ e adicionar seu respectivo fluxo de click;
