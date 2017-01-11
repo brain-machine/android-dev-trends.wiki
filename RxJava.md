@@ -89,8 +89,8 @@ git checkout -b rxjava
 
 ### Links Úteis
 
-1. [RxAndroid](https://github.com/ReactiveX/RxAndroid)
 1. [RxJava](https://github.com/ReactiveX/RxJava)
+1. [RxAndroid](https://github.com/ReactiveX/RxAndroid)
 1. [RxBinding](https://github.com/JakeWharton/RxBinding)
 1. [RxLifecycle](https://github.com/trello/RxLifecycle)
 1. [Programação Funcional Reativa no Android com RxJava/RxAndroid](https://www.infoq.com/br/presentations/programacao-funcional-reativa-rxjava)
