@@ -47,7 +47,7 @@
                 .groupBy(integer -> integer % 2 == 0)
                 .subscribe(grouped -> {
                     grouped.toList().subscribe(integers -> {
-                        System.out.println(integers + " (Even: " + grouped.getKey() + ")");
+                        System.out.println(integers + " (" + grouped.getKey() + ")");
                     });
                 });
 
@@ -76,7 +76,9 @@
                 filter(s -> s.contains("e")).
                 map(String::toUpperCase).
                 reduce(new StringBuilder(), StringBuilder::append).
-                subscribe(System.out::print, e -> {}, () -> System.out.println("!"));
+                subscribe(System.out::print, 
+                        e -> {}, 
+                        () -> System.out.println("!"));
 
     }
   }
