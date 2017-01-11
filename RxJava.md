@@ -9,6 +9,8 @@
   compile 'io.reactivex:rxjava:1.1.6'
   ```
 
+2. Abaixo seguem alguns exemplos estáticos que exploram algumas das features do RxJava:
+
   ```java
   public static void main(String[] args) {
 
@@ -18,7 +20,6 @@
     final Observable<List<String>> listObservable = Observable.just(list);
     // 3. Registers the Observer
     listObservable.subscribe(new Observer<List<String>>() {
-
       @Override
       public void onCompleted() {}
 
