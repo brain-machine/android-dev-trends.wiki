@@ -19,16 +19,16 @@
     // 3. Registers the Observer
     listObservable.subscribe(new Observer<List<String>>() {
 
-    @Override
-    public void onCompleted() {}
+      @Override
+      public void onCompleted() {}
 
-    @Override
-    public void onError(Throwable e) {}
+      @Override
+      public void onError(Throwable e) {}
 
-    @Override
-    public void onNext(List<String> list) {
-      System.out.println(list);
-    }
+      @Override
+      public void onNext(List<String> list) {
+        System.out.println(list);
+      }
     });
 
     // Filter even numbers
