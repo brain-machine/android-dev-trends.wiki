@@ -132,7 +132,7 @@
 ### Extras
 
 + [Retrolambda](https://github.com/evant/gradle-retrolambda)
-+ [Butter Knife](http://jakewharton.github.io/butterknife)
++ [Butter Knife](https://medium.com/android-dev-br/configurando-retrolambda-no-android-74f4a631c286)
 
 ### Links Úteis
 
