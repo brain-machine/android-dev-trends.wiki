@@ -133,6 +133,8 @@
 
 + [Retrolambda](https://medium.com/android-dev-br/configurando-retrolambda-no-android-74f4a631c286)
 + [Butter Knife](http://jakewharton.github.io/butterknife/)
++ [Adding and Handling Actions](https://developer.android.com/training/appbar/actions.html)
++ [How to make phone call using intent in android?](http://stackoverflow.com/questions/4275678/how-to-make-phone-call-using-intent-in-android)
 
 ### Links Úteis
 
