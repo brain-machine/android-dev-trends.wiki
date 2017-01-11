@@ -47,7 +47,8 @@
                 .groupBy(integer -> integer % 2 == 0)
                 .subscribe(grouped -> {
                     grouped.toList().subscribe(integers -> {
-                        System.out.println(integers + " (" + grouped.getKey() + ")");
+                        String out = integers + " (" + grouped.getKey() + ")"
+                        System.out.println(out);
                     });
                 });
 
