@@ -1,6 +1,6 @@
 Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será aplicada no consumo das seguintes API's: [GitHub Status](https://status.github.com/api) e [GitHub](https://developer.github.com/v3). Para isso, as seguintes atividades serão desenvolvidas:
 
-#### Novo Projeto
+### Novo Projeto
 
 1. Criar um novo projeto no Android Studio (versão de referência 2.2.3);
 2. Entender a estrutura inicial criada pelo IDE;
@@ -18,7 +18,7 @@ Aula onde a biblioteca [Retrofit](https://github.com/square/retrofit) será apli
     git push -u origin master
     ```
 
-#### Configurando o Retrofit
+### Configurando o Retrofit
 
 Antes de configurar o Retrofit, iremos criar uma nova branch, responsável por toda a implementação relacionada a esse tópico. A ideia é explorar as principais características do versionamento via Git.
 
