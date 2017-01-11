@@ -70,8 +70,7 @@
   final String baseUrl = GitHubOAuthApi.BASE_URL + "authorize";
   final String clientId = getString(R.string.oauth_client_id);
   final String redirectUri = this.getOAuthRedirectUri();
-  final Uri uri = Uri.parse(baseUrl + "?client_id=" + clientId 
-        + "&redirect_uri=" + redirectUri)
+  final Uri uri = Uri.parse(baseUrl + "?client_id=" + clientId + "&redirect_uri=" + redirectUri)
   Intent intent = new Intent(Intent.ACTION_VIEW, uri);
   startActivity(intent);
   ```
@@ -130,7 +129,12 @@
   ```
 11. [Hands On] Por fim, realize o tratamento dos erros utilizando a estrutura de callback do Retrofit e, em caso de sucesso, armazene a credencial obtida pelo objeto AccessToken reaproveitando a SharedPreference utilizada anteriormente. Isso garantirá que nossa aplicação se autorize independentemente da estratégia de autenticação, pois o _Header_ `Authorization` enviará a credencial de acordo com a SharedPreference armazenada: `Basic HASH_BASE64` ou `Bearer TOKEN_OAUTH`.
 
-#### Links Úteis
+### Extras
+
++ [Retrolambda](https://github.com/evant/gradle-retrolambda)
++ [Butter Knife](http://jakewharton.github.io/butterknife)
+
+### Links Úteis
 
 1. [Basic Athentication](https://futurestud.io/tutorials/android-basic-authentication-with-retrofit)
 1. [Token Authentication](https://futurestud.io/tutorials/retrofit-token-authentication-on-android)
