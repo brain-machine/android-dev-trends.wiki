@@ -2,4 +2,5 @@
 + [Data Binding Library](https://developer.android.com/topic/libraries/data-binding/index.html): documentação auxiliar para a nova biblioteca de data binding. Nesse sentido, segue um artigo interessante: [Two-way Android Data Binding](https://medium.com/@fabioCollini/android-data-binding-f9f9d3afc761);
 + [Handling Runtime Changes](https://developer.android.com/guide/topics/resources/runtime-changes.html): documentação auxiliar para problemas em manter estado ao mudar orientação;
 + [Cursos Android](https://www.udemy.com/user/vivekramesh2/): cursos grátis para quem está iniciando com Android na plataforma Udemy (canal [slidenerd](https://www.youtube.com/user/slidenerd));
++ [Picasso](http://square.github.io/picasso/): biblioteca (desenvolvida pela Square) para gerenciamento e cache de imagens;
 + [Crashlytics](https://fabric.io/kits/android/crashlytics/install): o Crashlytics é o kit do Fabric que tem como objetivo alertar o desenvolvedor quando ocorrem erros no aplicativo monitorado e disponibilizar uma série de relatórios a fim de facilitar a detecção e correção do problema.
