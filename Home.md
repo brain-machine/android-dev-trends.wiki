@@ -8,3 +8,4 @@ Bem vindo a wiki do treinamento TendÃªncias do Desenvolvimento Android! Nessa pÃ
 1. [Dagger 2](https://github.com/brain-machine/android-dev-trends/wiki/4.-Dagger-2)
 1. [Clean Architecture](https://github.com/brain-machine/android-dev-trends/wiki/5.-Clean-Architecture)
 1. [Model-View-Presenter (MVP)](https://github.com/brain-machine/android-dev-trends/wiki/6.-Model-View-Presenter-(MVP))
+1. [Refactoring (Clean MVP)](https://github.com/brain-machine/android-dev-trends/wiki/7.-Refactoring-(Clean-MVP))
