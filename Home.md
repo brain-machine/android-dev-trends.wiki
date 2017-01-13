@@ -9,3 +9,5 @@ Bem vindo a wiki do treinamento Tendências do Desenvolvimento Android! Nessa p�
 1. [Clean Architecture](https://github.com/brain-machine/android-dev-trends/wiki/5.-Clean-Architecture)
 1. [Model-View-Presenter (MVP)](https://github.com/brain-machine/android-dev-trends/wiki/6.-Model-View-Presenter-(MVP))
 1. [Refactoring (Clean MVP)](https://github.com/brain-machine/android-dev-trends/wiki/7.-Refactoring-(Clean-MVP))
+
+Tópicos [Extras](https://github.com/brain-machine/android-dev-trends/wiki/Extras)
